@@ -1,0 +1,41 @@
+button{
+   color: rgb(255, 255, 255);
+    border-radius: 20px;
+    font-size: 25px;
+    background-color: blue;
+    border-radius: 25px;
+
+}
+button:hover{
+    color: rgb(230, 255, 4);
+}
+#con{
+    background-color: rgb(5, 83, 162);
+    width:800px;
+    border-radius: 25px;
+
+
+}
+#mm{
+    height: 300px;
+    margin-left:310px;
+    margin-top: -195px;
+    color: rgb(226, 226, 226);
+
+}
+#mn{
+    
+    height: 200px;
+    margin-left: 550px;
+    margin-top: -315px;
+    color: rgb(226, 226, 226);
+}
+#op{
+    border-radius: 25px;
+}
+a{
+    text-decoration-line: none;
+    text-transform:uppercase;
+    font-size: small;
+    color: rgb(255, 255, 255);
+}
